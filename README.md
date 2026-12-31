@@ -2,13 +2,13 @@
 
 A simple Python-based number guessing game where the player tries to guess a randomly generated number between **1 and 100**.
 
-## 🚀 Features
-✅ Random number generation  
-✅ Higher/Lower hints  
-✅ Tracks number of attempts  
-✅ Simple terminal-based gameplay  
+## Features: 
+- Random number generation  
+- Higher/Lower hints  
+- Tracks number of attempts  
+- Simple terminal-based gameplay  
 
-## 🛠️ Tech Stack
+## Tech Stack
 - Python
 - Random Module
 
@@ -36,7 +36,7 @@ python main.py
   - **"Lower number please"**
 - Keep guessing until you get the correct answer!
 
-## 📚 Concepts Used
+## Concepts Used
 - `while` loops
 - `if-elif` conditions
 - User input (`input()`)
