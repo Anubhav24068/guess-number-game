@@ -12,7 +12,7 @@ A simple Python-based number guessing game where the player tries to guess a ran
 - Python
 - Random Module
 
-## ▶️ How to Run
+## How to Run
 
 1. Clone the repository
 
